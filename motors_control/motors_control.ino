@@ -66,7 +66,7 @@ void handleCommand(String cmd) {
     cmd = cmd.substring(0, sp);
   }
 
-  if      (cmd == "forward") { setPins(0, 1);   setMotors(speed, speed); }
+  if      (cmd == "forward") { setPins(1, 1);   setMotors(speed, speed); }
   else if (cmd == "back")    { setPins(-1, -1); setMotors(speed, speed); }
   else if (cmd == "left")    { setPins(-1, 1);  setMotors(speed, speed); }
   else if (cmd == "right")   { setPins(1, -1);  setMotors(speed, speed); }
